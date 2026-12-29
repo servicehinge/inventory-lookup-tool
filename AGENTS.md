@@ -219,6 +219,7 @@ curl "http://localhost:7860/lookup?model=K51M-450-C4-US19&key=test"
 | `K51M-450-C4-316` (any color) | 316 colors first, then 304 colors, each labeled 316 / 304 |
 | `K51GG-600-SA-US32D` (also `K51GG-SA-US32D`, full SKU) | Found; TW = 8 finished + 11 semi-finished; bottleneck "SA semi-finished" |
 | `K51GG-B3` | Sizeless set splits into DS/HS/SA; any-color table renders |
+| `K51M-400Z-B3-58R-US32D` | Lettered size (zigzag) splits into DS/HA/SA = 1CAWAT4005RZ / 4007RZ / 4001RZ; TW shows real stock, not "no ERP" |
 | `K51LSWRH-450-A3-US32D` | Swing Clear branch works |
 | Dealer password, any model | English only; no Taiwan, warehouse or part numbers |
 
@@ -241,6 +242,8 @@ curl "http://localhost:7860/lookup?model=K51M-450-C4-US19&key=test"
   `inventory_lookup_2026-11-27.xlsx`), never on top of an original.
 - Don't hard-code "the 3rd segment is the set code". Use `set_code_of` / `base_of` /
   `is_base_only`, because K51GG names have no size.
+- Don't test for a size with `isdigit()` alone: sizes can carry a letter (`400Z`, `500D`,
+  `545D`). Use `_is_size`.
 - Don't add US ship methods together, and don't report a number when a piece is missing a
   part number.
 - Don't deploy Cloud Run from `app/`; it would upload `.streamlit/secrets.toml`.

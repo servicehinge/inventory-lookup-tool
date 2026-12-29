@@ -32,6 +32,13 @@ COLOR_NAMES = {"US32D": "Satin Stainless", "US19": "Flat Black", "695": "Dark Br
                "US4": "Satin Brass", "US10": "Satin Bronze"}
 # 「純顏色」變體：方角(SQ,名稱不含 14R/58R) + 304(名稱不含 -316)，finish 就是單一顏色碼
 _PURE_COLOR = re.compile(r"^(US\d+[A-Z]?|\d{3})$")
+# 尺寸段：純數字（400/450），或三位數＋一個字母的款式尺寸（400Z 鋸齒、500D、545D）。
+_SIZE_RE = re.compile(r"^\d{3}[A-Z]$")
+
+
+def _is_size(p):
+    """型號裡的一段是不是尺寸。只認 isdigit 會把 400Z 當成套組碼，拆單片組出 K51M-DS-B3-… 這種錯名。"""
+    return p.isdigit() or bool(_SIZE_RE.match(p))
 
 HUBSPOT_TOKEN = os.environ.get("HUBSPOT_API_TOKEN", "")
 # 台灣 AU1 庫存：工廠每天把最新一份匯出（庫存現量.xlsx）丟進這個 Drive 資料夾。
@@ -63,11 +70,11 @@ def normalize_model(model):
 
 
 def set_code_of(model):
-    """型號裡的套組／單片碼：跳過系列、純數字尺寸、顏色、鋼級，取第一個剩下的段。
-    K51M-450-C4-US19 → C4；K51GG-SA-US32D → SA；K51GG-600-B2-US32D → B2。"""
+    """型號裡的套組／單片碼：跳過系列、尺寸（含 400Z/500D 這種帶字母的）、顏色、鋼級，取第一個剩下的段。
+    K51M-450-C4-US19 → C4；K51GG-SA-US32D → SA；K51GG-600-B2-US32D → B2；K51M-400Z-B3-58R-US32D → B3。"""
     parts = normalize_model(model).split("-")
     for p in parts[1:]:
-        if p.isdigit() or _PURE_COLOR.match(p) or p in ("SQ", "304", "316"):
+        if _is_size(p) or _PURE_COLOR.match(p) or p in ("SQ", "304", "316"):
             continue
         return p
     return ""
@@ -89,7 +96,7 @@ def split_color(model):
 
 def _has_size(m):
     parts = normalize_model(m).split("-")
-    return len(parts) >= 2 and parts[1].isdigit()
+    return len(parts) >= 2 and _is_size(parts[1])
 
 
 def base_of(model):
@@ -161,9 +168,10 @@ def extract_models(text, limit=10):
 
 
 def family_of(model):
-    """型號 → 系列前綴（抓前兩段）。K51M-400-A3-US32D → K51M-400；K51LSWRH-450-A3-US32D → K51LSWRH-450。"""
+    """型號 → 系列前綴（抓前兩段）。K51M-400-A3-US32D → K51M-400；K51M-400Z-B3-US32D → K51M-400Z；
+    K51LSWRH-450-A3-US32D → K51LSWRH-450。"""
     parts = normalize_model(model).split("-")
-    if len(parts) >= 2 and not parts[1].isdigit():
+    if len(parts) >= 2 and not _is_size(parts[1]):
         return parts[0]        # 名稱不含尺寸的系列（K51GG-B3-US19）→ 用系列前綴 K51GG 撈，單片才撈得到
     return "-".join(parts[:2]) if len(parts) >= 2 else normalize_model(model)
 
