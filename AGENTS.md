@@ -208,6 +208,11 @@ curl "http://localhost:7860/lookup?model=K51M-450-C4-US19&key=test"
 
 ## How to verify
 
+0. **Run the regression suite after every code change, before any commit or deploy:**
+   `python3 tests/run_regression.py` (from `app/`). All 22 cases must pass. It compares
+   pieces, counts, ERP numbers and "unconfirmable" flags against `tests/golden.json`, not
+   stock quantities. Only run `--update` after confirming the new output is correct.
+
 1. **Regression cases.** Numbers change with stock, so check the *behavior*:
 
 | Model | Expected behavior |

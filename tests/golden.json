@@ -1,0 +1,508 @@
+{
+ "any_color:K51M-400Z-B3": {
+  "base": "K51M-400Z-B3",
+  "found": true,
+  "rows": [
+   [
+    "695",
+    "304"
+   ],
+   [
+    "US19",
+    "304"
+   ],
+   [
+    "US32D",
+    "304"
+   ],
+   [
+    "US4",
+    "304"
+   ]
+  ]
+ },
+ "any_color:K51M-450-C4-316": {
+  "base": "K51M-450-C4",
+  "found": true,
+  "rows": [
+   [
+    "695",
+    "304"
+   ],
+   [
+    "695-316",
+    "316"
+   ],
+   [
+    "US10",
+    "304"
+   ],
+   [
+    "US10-316",
+    "316"
+   ],
+   [
+    "US19",
+    "304"
+   ],
+   [
+    "US19-316",
+    "316"
+   ],
+   [
+    "US32D",
+    "304"
+   ],
+   [
+    "US32D-316",
+    "316"
+   ],
+   [
+    "US4",
+    "304"
+   ],
+   [
+    "US4-316",
+    "316"
+   ]
+  ]
+ },
+ "single:K51GG-600-SA-US32D": {
+  "found": true,
+  "missing_erp": [],
+  "pieces": [
+   [
+    "SA",
+    1,
+    "1CADG600G10S"
+   ]
+  ],
+  "set_code": "SA",
+  "set_name": "K51GG-SA-US32D",
+  "tw_unconfirmable": false
+ },
+ "single:K51GG-B3-US19": {
+  "found": true,
+  "missing_erp": [],
+  "pieces": [
+   [
+    "DS",
+    1,
+    null
+   ],
+   [
+    "HS",
+    1,
+    "1CADG600G16SB"
+   ],
+   [
+    "SA",
+    1,
+    "1CADG600G10SB"
+   ]
+  ],
+  "set_code": "B3",
+  "set_name": "K51GG-B3-US19",
+  "tw_unconfirmable": false
+ },
+ "single:K51M-400-A3-US32D": {
+  "found": true,
+  "missing_erp": [],
+  "pieces": [
+   [
+    "SA",
+    2,
+    "1CAWAT4001"
+   ],
+   [
+    "SA1",
+    1,
+    "1CAWAT4003"
+   ]
+  ],
+  "set_code": "A3",
+  "set_name": "K51M-400-A3-US32D",
+  "tw_unconfirmable": false
+ },
+ "single:K51M-400-B3-58R-US32D": {
+  "found": true,
+  "missing_erp": [],
+  "pieces": [
+   [
+    "DS",
+    1,
+    "1CAWAT4005R"
+   ],
+   [
+    "HA",
+    1,
+    "1CAWAT4007R"
+   ],
+   [
+    "SA",
+    1,
+    "1CAWAT4001R"
+   ]
+  ],
+  "set_code": "B3",
+  "set_name": "K51M-400-B3-58R-US32D",
+  "tw_unconfirmable": false
+ },
+ "single:K51M-400-B3-US32D-316": {
+  "found": true,
+  "missing_erp": [],
+  "pieces": [
+   [
+    "DS",
+    1,
+    "1CAWAT514005"
+   ],
+   [
+    "HA",
+    1,
+    "1CAWAT514007"
+   ],
+   [
+    "SA",
+    1,
+    "1CAWAT514001"
+   ]
+  ],
+  "set_code": "B3",
+  "set_name": "K51M-400-B3-US32D-316",
+  "tw_unconfirmable": false
+ },
+ "single:K51M-400Z-A3-58R-US32D": {
+  "found": true,
+  "missing_erp": [],
+  "pieces": [
+   [
+    "SA",
+    2,
+    "1CAWAT4001RZ"
+   ],
+   [
+    "SA1",
+    1,
+    "1CAWAT4003RZ"
+   ]
+  ],
+  "set_code": "A3",
+  "set_name": "K51M-400Z-A3-58R-US32D-zigzag",
+  "tw_unconfirmable": false
+ },
+ "single:K51M-400Z-B3-58R-US19": {
+  "found": true,
+  "missing_erp": [],
+  "pieces": [
+   [
+    "DS",
+    1,
+    "1CAWAT4005RZB"
+   ],
+   [
+    "HA",
+    1,
+    "1CAWAT4007RZB"
+   ],
+   [
+    "SA",
+    1,
+    "1CAWAT4001RZB"
+   ]
+  ],
+  "set_code": "B3",
+  "set_name": "K51M-400Z-B3-58R-US19",
+  "tw_unconfirmable": false
+ },
+ "single:K51M-400Z-B3-58R-US32D": {
+  "found": true,
+  "missing_erp": [],
+  "pieces": [
+   [
+    "DS",
+    1,
+    "1CAWAT4005RZ"
+   ],
+   [
+    "HA",
+    1,
+    "1CAWAT4007RZ"
+   ],
+   [
+    "SA",
+    1,
+    "1CAWAT4001RZ"
+   ]
+  ],
+  "set_code": "B3",
+  "set_name": "K51M-400Z-B3-58R-US32D-zigzag",
+  "tw_unconfirmable": false
+ },
+ "single:K51M-400Z-B3-US32D": {
+  "found": true,
+  "missing_erp": [
+   "HA"
+  ],
+  "pieces": [
+   [
+    "DS",
+    1,
+    "1CAWAT4005Z"
+   ],
+   [
+    "HA",
+    1,
+    null
+   ],
+   [
+    "SA",
+    1,
+    "1CAWAT4001Z"
+   ]
+  ],
+  "set_code": "B3",
+  "set_name": "K51M-400Z-B3-US32D-zigzag",
+  "tw_unconfirmable": true
+ },
+ "single:K51M-450-A4-US32D": {
+  "found": true,
+  "missing_erp": [],
+  "pieces": [
+   [
+    "DS",
+    1,
+    "1CAWAT4525"
+   ],
+   [
+    "SA",
+    2,
+    "1CAWAT4501"
+   ],
+   [
+    "SA1",
+    1,
+    "1CAWAT4502"
+   ]
+  ],
+  "set_code": "A4",
+  "set_name": "K51M-450-A4-US32D",
+  "tw_unconfirmable": false
+ },
+ "single:K51M-450-C3-695": {
+  "found": true,
+  "missing_erp": [],
+  "pieces": [
+   [
+    "SB",
+    1,
+    "1CAWAT4503A"
+   ],
+   [
+    "SA",
+    1,
+    "1CAWAT4501A"
+   ],
+   [
+    "SA1",
+    1,
+    "1CAWAT4502A"
+   ]
+  ],
+  "set_code": "C3",
+  "set_name": "K51M-450-C3-695",
+  "tw_unconfirmable": false
+ },
+ "single:K51M-450-C4-US19": {
+  "found": true,
+  "missing_erp": [],
+  "pieces": [
+   [
+    "DS",
+    1,
+    "1CAWAT4525B"
+   ],
+   [
+    "SA",
+    1,
+    "1CAWAT4501B"
+   ],
+   [
+    "SB",
+    1,
+    "1CAWAT4503B"
+   ],
+   [
+    "SA1",
+    1,
+    "1CAWAT4502B"
+   ]
+  ],
+  "set_code": "C4",
+  "set_name": "K51M-450-C4-US19",
+  "tw_unconfirmable": false
+ },
+ "single:K51M-450-C4-US19-316": {
+  "found": true,
+  "missing_erp": [
+   "SB"
+  ],
+  "pieces": [
+   [
+    "DS",
+    1,
+    "1CAWAT514525B"
+   ],
+   [
+    "SA",
+    1,
+    "1CAWAT514501B"
+   ],
+   [
+    "SB",
+    1,
+    null
+   ],
+   [
+    "SA1",
+    1,
+    "1CAWAT514502B"
+   ]
+  ],
+  "set_code": "C4",
+  "set_name": "K51M-450-C4-US19-316",
+  "tw_unconfirmable": true
+ },
+ "single:K51M-450-WP01-US32D": {
+  "found": true,
+  "missing_erp": [],
+  "pieces": [
+   [
+    "WP",
+    1,
+    "2CA00003S"
+   ]
+  ],
+  "set_code": "WP01",
+  "set_name": "K51M-450/K51GM-90°DoorStop-US32D",
+  "tw_unconfirmable": false
+ },
+ "single:K51M-500D-B5-US32D": {
+  "found": true,
+  "missing_erp": [],
+  "pieces": [
+   [
+    "DS",
+    2,
+    "1CAWAT5003"
+   ],
+   [
+    "SA",
+    2,
+    "1CAWAT5004"
+   ],
+   [
+    "HA",
+    1,
+    "1CAWAT5008"
+   ]
+  ],
+  "set_code": "B5",
+  "set_name": "K51M-500D-B5-US32D",
+  "tw_unconfirmable": false
+ },
+ "single:K51M-545D-B4-US32D": {
+  "found": true,
+  "missing_erp": [],
+  "pieces": [
+   [
+    "DS",
+    1,
+    "1CAWAT5033"
+   ],
+   [
+    "SA",
+    2,
+    "1CAWAT5034"
+   ],
+   [
+    "HA",
+    1,
+    "1CAWAT5038"
+   ]
+  ],
+  "set_code": "B4",
+  "set_name": "K51M-545D-B4-US32D",
+  "tw_unconfirmable": false
+ },
+ "single:K51M-999-Z9-US32D": {
+  "found": false,
+  "missing_erp": [],
+  "pieces": [],
+  "set_code": "Z9",
+  "set_name": null,
+  "tw_unconfirmable": false
+ },
+ "single:K51P-500-A3-US19": {
+  "found": true,
+  "missing_erp": [],
+  "pieces": [
+   [
+    "SA",
+    2,
+    "1CADP50600G0B"
+   ],
+   [
+    "SA1",
+    1,
+    "1CADP50600G6B"
+   ]
+  ],
+  "set_code": "A3",
+  "set_name": "K51P-500-A3-US19",
+  "tw_unconfirmable": false
+ },
+ "single:K51PS-500-B3-US32D": {
+  "found": true,
+  "missing_erp": [],
+  "pieces": [
+   [
+    "DS",
+    1,
+    "1CADPS50600G5S"
+   ],
+   [
+    "HA",
+    1,
+    "1CADPS50600G3S"
+   ],
+   [
+    "SA",
+    1,
+    "1CADPS50600G0S"
+   ]
+  ],
+  "set_code": "B3",
+  "set_name": "K51PS-500-B3-US32D",
+  "tw_unconfirmable": false
+ },
+ "single:swing clear 545 A3 US19": {
+  "found": true,
+  "missing_erp": [],
+  "pieces": [
+   [
+    "SA",
+    2,
+    "1CAWAT453RHB"
+   ],
+   [
+    "SA1",
+    1,
+    "1CAWAT452RHB"
+   ]
+  ],
+  "set_code": "A3",
+  "set_name": "K51L-SWRH-545-A3-US19",
+  "tw_unconfirmable": false
+ }
+}
